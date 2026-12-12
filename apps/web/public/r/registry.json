@@ -425,6 +425,10 @@
       "type": "registry:ui"
     },
     {
+      "name": "particle-morph",
+      "type": "registry:ui"
+    },
+    {
       "name": "phone-stack-carousel",
       "type": "registry:ui"
     },

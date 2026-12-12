@@ -212,6 +212,10 @@ const PREVIEW_OVERRIDES: Record<string, Partial<PreviewDefinition>> = {
     height: "tall",
     stageBackground: "plain",
   },
+  "particle-morph": {
+    height: "tall",
+    stageBackground: "plain",
+  },
   "glitch-liquid-text": {
     height: "tall",
   },

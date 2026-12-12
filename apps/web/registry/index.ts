@@ -775,6 +775,16 @@ export const components: Record<string, ComponentMetadata> = {
     previewImage: "/preview-stills/phone-stack-carousel-light.webp",
     addedAt: "2026-12-10",
   },
+  "particle-morph": {
+    title: "Particle Morph",
+    description:
+      "A dense cloud of glowing particles that flows between a sphere, cube, pyramid, torus, galaxy, and wave, with curved arc transitions, swirl, dispersion, and bloom.",
+    category: "Premium Components",
+    extraCategories: ["Hero Backgrounds", "Visual Effects"],
+    slug: "particle-morph",
+    previewImage: "/preview-stills/particle-morph-light.webp",
+    addedAt: "2026-12-12",
+  },
   "curve-wall": {
     title: "Curve Wall",
     description:
@@ -1259,6 +1269,7 @@ export const FEATURED_SLUGS = [
   "circular-gallery",
   "water-reflection-carousel",
   "phone-stack-carousel",
+  "particle-morph",
   "streamline-carousel",
   "cinematic-card-carousel",
   "gsap-text",

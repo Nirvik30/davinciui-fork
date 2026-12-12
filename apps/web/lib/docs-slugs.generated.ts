@@ -137,4 +137,5 @@ export const DOCS_SLUGS = [
   "editorial-card-arc-preloader",
   "masked-arc-preloader",
   "editorial-curtain-preloader",
+  "particle-morph",
 ] as const;
