@@ -583,6 +583,10 @@ const docsImportMap: Record<
     import("@/components/docs/editorial-curtain-preloader").then((m) => ({
       default: m.PremiumPreloaderDocs,
     })),
+  "particle-morph": () =>
+    import("@/components/docs/particle-morph").then((m) => ({
+      default: m.ParticleMorphDocs,
+    })),
 };
 
 /**
